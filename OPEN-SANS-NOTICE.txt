@@ -1,0 +1,4 @@
+Open Sans Semibold
+Digitized data copyright © 2011, Google Corporation.
+Licensed under the Apache License, Version 2.0.
+The embedded TrueType font was subset to the ten digits used by this clock.

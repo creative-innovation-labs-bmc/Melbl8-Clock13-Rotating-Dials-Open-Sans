@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-prWg80Yr8Bzk/PgrrQAyDuxbHwoWvdecuDgZPkleLb8='; style-src 'sha256-Ks4WlFZYPLNMres0HimanF23ojanEr9Ayy4WfKl74uE='; font-src data:; base-uri 'none'; form-action 'none'">
+  <title>Clock 25A · Three Rotating Dials</title>
+  <style>
+    @font-face {
+    font-family: "Open Sans";
+    src: url(data:font/ttf;base64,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AJoBMQCyAAAAAAAPALoAAwABBAkAAABoAAAAAwABBAkAAQAkAGgAAwABBAkAAgAOAIwAAwABBAkAAwBOAJoAAwABBAkABAAkAGgAAwABBAkABQAYAOgAAwABBAkABgAiAQAAAwABBAkABwCkASIAAwABBAkACAAoAcYAAwABBAkACwA4Ae4AAwABBAkADABcAiYAAwABBAkADQBcAoIAAwABBAkADgBUAt4AAwABBAkAEAASAzIAAwABBAkAEQAQA0QARABpAGcAaQB0AGkAegBlAGQAIABkAGEAdABhACAAYwBvAHAAeQByAGkAZwBoAHQAIACpACAAMgAwADEAMQAsACAARwBvAG8AZwBsAGUAIABDAG8AcgBwAG8AcgBhAHQAaQBvAG4ALgBPAHAAZQBuACAAUwBhAG4AcwAgAFMAZQBtAGkAYgBvAGwAZABSAGUAZwB1AGwAYQByAEEAcwBjAGUAbgBkAGUAcgAgAC0AIABPAHAAZQBuACAAUwBhAG4AcwAgAFMAZQBtAGkAYgBvAGwAZAAgAEIAdQBpAGwAZAAgADEAMAAwAFYAZQByAHMAaQBvAG4AIAAxAC4AMQAwAE8AcABlAG4AUwBhAG4AcwAtAFMAZQBtAGkAYgBvAGwAZABPAHAAZQBuACAAUwBhAG4AcwAgAGkAcwAgAGEAIAB0AHIAYQBkAGUAbQBhAHIAawAgAG8AZgAgAEcAbwBvAGcAbABlACAAYQBuAGQAIABtAGEAeQAgAGIAZQAgAHIAZQBnAGkAcwB0AGUAcgBlAGQAIABpAG4AIABjAGUAcgB0AGEAaQBuACAAagB1AHIAaQBzAGQAaQBjAHQAaQBvAG4AcwAuAEEAcwBjAGUAbgBkAGUAcgAgAEMAbwByAHAAbwByAGEAdABpAG8AbgBoAHQAdABwADoALwAvAHcAdwB3AC4AYQBzAGMAZQBuAGQAZQByAGMAbwByAHAALgBjAG8AbQAvAGgAdAB0AHAAOgAvAC8AdwB3AHcALgBhAHMAYwBlAG4AZABlAHIAYwBvAHIAcAAuAGMAbwBtAC8AdAB5AHAAZQBkAGUAcwBpAGcAbgBlAHIAcwAuAGgAdABtAGwATABpAGMAZQBuAHMAZQBkACAAdQBuAGQAZQByACAAdABoAGUAIABBAHAAYQBjAGgAZQAgAEwAaQBjAGUAbgBzAGUALAAgAFYAZQByAHMAaQBvAG4AIAAyAC4AMABoAHQAdABwADoALwAvAHcAdwB3AC4AYQBwAGEAYwBoAGUALgBvAHIAZwAvAGwAaQBjAGUAbgBzAGUAcwAvAEwASQBDAEUATgBTAEUALQAyAC4AMABPAHAAZQBuACAAUwBhAG4AcwBTAGUAbQBpAGIAbwBsAGQAAAADAAAAAAAA/2YAZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAgAIAAr//wAPAAEAAAAMAAAAAAAAAAIAAQAAAAoAAQAAAAEAAAAKAAwADgAAAAAAAAABAAAACgAWABgAAWxhdG4ACAAAAAAAAAAAAAA=) format("truetype");
+    font-weight: 600;
+    font-display: block;
+  }
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: #212620;
+    }
+    body { display: grid; place-items: center; }
+    #stage {
+      position: relative;
+      width: 100vw;
+      overflow: hidden;
+    }
+    #clock {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .dial, .colon, .rim-stroke {
+      position: absolute;
+      top: 50%;
+      height: auto;
+      will-change: transform;
+    }
+    .dial, .rim-stroke { width: 20%; }
+    .rim-stroke { will-change: transform, opacity; }
+    .colon { width: 1.0416667%; }
+    @media (min-aspect-ratio: 320/67) {
+      #stage { width: 477.61194vh; }
+    }
+  </style>
+</head>
+<body>
+  <div id="stage" role="img" aria-label="Melbourne time">
+    <canvas id="clock" width="3840" height="804" aria-hidden="true"></canvas>
+  </div>
+  <script>
+    (function () {
+      'use strict';
+
+      var stage = document.getElementById('stage');
+      var clock = document.getElementById('clock');
+      var ctx = clock.getContext('2d');
+      var tau = 2 * Math.PI;
+      var centreY = clock.height / 2;
+      var pairCentres = [810, 1920, 3030];
+      var digitOffset = 122;
+      var dialCentre = 384;
+      var rimRadius = 374;
+      var faceFont = '600 365px "Open Sans", sans-serif';
+      var formatter = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Australia/Melbourne',
+        hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+      });
+      var blinkDuration = 160;
+      var colonSettleDuration = 200;
+      var colonScaleIncrease = 0.22;
+      var lastSecond = -1;
+      var lastFrameTime = -Infinity;
+      var lastColonScale;
+      var pairs;
+
+      function circle(context, radius) {
+        context.beginPath();
+        context.arc(0, 0, radius, 0, tau);
+      }
+
+      function buildDial(segmentCount, majorInterval, centreX) {
+        var dial = document.createElement('canvas');
+        dial.width = dial.height = dialCentre * 2;
+        dial.className = 'dial';
+        dial.setAttribute('aria-hidden', 'true');
+        dial.style.left = (100 * centreX / clock.width) + '%';
+        stage.insertBefore(dial, clock);
+
+        var dialCtx = dial.getContext('2d');
+        dialCtx.translate(dialCentre, dialCentre);
+
+        circle(dialCtx, rimRadius);
+        dialCtx.fillStyle = '#282f28';
+        dialCtx.fill();
+        dialCtx.strokeStyle = '#484f45';
+        dialCtx.lineWidth = 2;
+        dialCtx.stroke();
+
+        circle(dialCtx, 312);
+        dialCtx.strokeStyle = '#3d473c';
+        dialCtx.stroke();
+
+        dialCtx.beginPath();
+        dialCtx.moveTo(0, 0);
+        dialCtx.lineTo(-22, -304);
+        dialCtx.lineTo(22, -304);
+        dialCtx.closePath();
+        dialCtx.fillStyle = '#404c38';
+        dialCtx.fill();
+
+        for (var mark = 0; mark < segmentCount; mark++) {
+          var angle = mark * tau / segmentCount - Math.PI / 2;
+          var quadrant = mark % (segmentCount / 4) === 0;
+          var major = mark % majorInterval === 0;
+          var inner = quadrant ? 319 : major ? 335 : 347;
+          var outer = 361;
+
+          dialCtx.beginPath();
+          dialCtx.moveTo(Math.cos(angle) * inner, Math.sin(angle) * inner);
+          dialCtx.lineTo(Math.cos(angle) * outer, Math.sin(angle) * outer);
+          dialCtx.strokeStyle = mark === 0 ? '#89C925' : major ? '#7f8d79' : '#5c6859';
+          dialCtx.lineWidth = quadrant ? 9 : major ? 5 : 3;
+          dialCtx.stroke();
+        }
+
+        circle(dialCtx, 13);
+        dialCtx.fillStyle = '#88977d';
+        dialCtx.fill();
+        circle(dialCtx, 6);
+        dialCtx.fillStyle = '#282f28';
+        dialCtx.fill();
+
+        return dial;
+      }
+
+      function setDialPosition(dial, turns) {
+        dial.style.transform = 'translate(-50%, -50%) rotate(' + turns + 'turn)';
+      }
+
+      function buildRimStroke(centreX) {
+        var stroke = document.createElement('canvas');
+        stroke.width = stroke.height = dialCentre * 2;
+        stroke.className = 'rim-stroke';
+        stroke.setAttribute('aria-hidden', 'true');
+        stroke.style.left = (100 * centreX / clock.width) + '%';
+        stage.insertBefore(stroke, clock);
+
+        var strokeCtx = stroke.getContext('2d');
+        var top = -Math.PI / 2;
+        strokeCtx.beginPath();
+        strokeCtx.arc(dialCentre, dialCentre, rimRadius, top - tau / 12, top + tau / 12);
+        strokeCtx.lineWidth = 7;
+        strokeCtx.lineCap = 'round';
+        strokeCtx.strokeStyle = '#89C925';
+        strokeCtx.stroke();
+        return stroke;
+      }
+
+      function updateRimStroke(stroke, elapsed, duration) {
+        if (elapsed >= duration) {
+          stroke.style.opacity = '0';
+          stroke.style.visibility = 'hidden';
+          return;
+        }
+
+        var progress = elapsed / duration;
+        var easedTurns = (1 - Math.cos(Math.PI * progress)) / 2;
+        var fadeRemaining = Math.min(1, (1 - progress) / 0.25);
+        var opacity = fadeRemaining * fadeRemaining * (3 - 2 * fadeRemaining);
+        setDialPosition(stroke, easedTurns);
+        stroke.style.opacity = String(opacity);
+        stroke.style.visibility = 'visible';
+      }
+
+      function buildColon(centreX) {
+        var colon = document.createElement('canvas');
+        colon.width = 40;
+        colon.height = 124;
+        colon.className = 'colon';
+        colon.setAttribute('aria-hidden', 'true');
+        colon.style.left = (100 * centreX / clock.width) + '%';
+        stage.insertBefore(colon, clock);
+
+        var dots = colon.getContext('2d');
+        dots.fillStyle = '#ffffff';
+        dots.beginPath();
+        dots.arc(20, 20, 12, 0, tau);
+        dots.moveTo(32, 104);
+        dots.arc(20, 104, 12, 0, tau);
+        dots.fill();
+        return colon;
+      }
+
+      function updateColons(milliseconds) {
+        var remaining = Math.max(0, 1 - (milliseconds - blinkDuration) / colonSettleDuration);
+        var scale = milliseconds < blinkDuration ? 0 : 1 + colonScaleIncrease * remaining * remaining;
+        if (scale === lastColonScale) return;
+
+        for (var index = 0; index < colons.length; index++) {
+          colons[index].style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
+        }
+        lastColonScale = scale;
+      }
+
+      function drawDigits() {
+        ctx.clearRect(0, 0, clock.width, clock.height);
+        ctx.fillStyle = '#ffffff';
+        ctx.font = faceFont;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'alphabetic';
+
+        var metrics = ctx.measureText('0');
+        var digitBaseline = centreY +
+          ((metrics.actualBoundingBoxAscent || 265) -
+          (metrics.actualBoundingBoxDescent || 0)) / 2;
+
+        for (var column = 0; column < pairCentres.length; column++) {
+          var x = pairCentres[column];
+          ctx.fillText(pairs[column][0], x - digitOffset, digitBaseline);
+          ctx.fillText(pairs[column][1], x + digitOffset, digitBaseline);
+        }
+      }
+
+      function render() {
+        var now = Date.now();
+        var second = Math.floor(now / 1000);
+        var milliseconds = now - second * 1000;
+        var secondChanged = second !== lastSecond;
+
+        if (secondChanged) {
+          var time = formatter.format(new Date(now));
+          pairs = time.split(':');
+          lastSecond = second;
+          setDialPosition(secondDial, Number(pairs[2]) / 60);
+          stage.setAttribute('aria-label', 'Melbourne time ' + time);
+          drawDigits();
+        }
+
+        var preciseSecond = Number(pairs[2]) + milliseconds / 1000;
+        var preciseMinute = Number(pairs[1]) + preciseSecond / 60;
+        var preciseHour = Number(pairs[0]) + preciseMinute / 60;
+        setDialPosition(hourDial, preciseHour / 24);
+        setDialPosition(minuteDial, preciseMinute / 60);
+
+        var minuteElapsed = preciseSecond * 1000;
+        var hourElapsed = Number(pairs[1]) * 60000 + minuteElapsed;
+        updateRimStroke(hourStroke, hourElapsed, 10000);
+        updateRimStroke(minuteStroke, minuteElapsed, 5000);
+        updateRimStroke(secondStroke, milliseconds, 1000);
+        updateColons(milliseconds);
+      }
+
+      function animate(frameTime) {
+        if (frameTime - lastFrameTime >= 30) {
+          render();
+          lastFrameTime = frameTime;
+        }
+        requestAnimationFrame(animate);
+      }
+
+      var hourDial = buildDial(24, 3, pairCentres[0]);
+      var minuteDial = buildDial(60, 5, pairCentres[1]);
+      var secondDial = buildDial(60, 5, pairCentres[2]);
+      var hourStroke = buildRimStroke(pairCentres[0]);
+      var minuteStroke = buildRimStroke(pairCentres[1]);
+      var secondStroke = buildRimStroke(pairCentres[2]);
+      var colons = [
+        buildColon((pairCentres[0] + pairCentres[1]) / 2),
+        buildColon((pairCentres[1] + pairCentres[2]) / 2)
+      ];
+      render();
+      requestAnimationFrame(animate);
+      if (document.fonts) {
+        document.fonts.load(faceFont, '0123456789').then(drawDigits, function () {});
+      }
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) render();
+      });
+    }());
+  </script>
+</body>
+</html>
